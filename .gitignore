@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+*.pyc
+seen_listings.json
+etsy.html
+.venv/
